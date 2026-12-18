@@ -96,4 +96,7 @@ a { color: var(--green); }
 }
 .cards small { display: block; color: var(--muted); font-weight: 400; }
 
+.store-badge { display: inline-block; margin-top: 20px; line-height: 0; }
+.store-badge img { display: block; height: 48px; width: auto; }
+
 footer { margin-top: 32px; color: var(--muted); font-size: 14px; text-align: center; }
